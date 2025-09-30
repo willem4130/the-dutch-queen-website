@@ -1,0 +1,27 @@
+{
+  "title": "About The Dutch Queen",
+  "descriptions": {
+    "short": "The Dutch Queen delivers royal rock performances with passion and power",
+    "medium": "The Dutch Queen is a dynamic rock band that combines classic rock influences with modern energy, creating an unforgettable live experience. Our performances capture the essence of rock royalty while bringing fresh passion to every stage.",
+    "long": "Born from a shared love of rock music and live performance, The Dutch Queen brings together talented musicians dedicated to delivering royal rock experiences. We believe in the power of rock music to connect people, evoke emotions, and create lasting memories.\n\nOur repertoire spans from classic rock anthems to contemporary hits, all delivered with the regal energy and passion that defines The Dutch Queen. Every show is a journey through the best of rock, performed with precision, heart, and royal flair."
+  },
+  "story": {
+    "founding": "Founded by musicians passionate about bringing royal rock energy to every performance",
+    "mission": "To deliver authentic, high-energy rock performances that embody the spirit of rock royalty",
+    "vision": "Becoming the premier royal rock experience, ruling stages across the world"
+  },
+  "members": [
+    {
+      "name": "Band Member 1",
+      "role": "Lead Vocals",
+      "bio": "Royal vocalist with commanding stage presence and years of rock experience",
+      "image": "/content/bands/the-dutch-queen/assets/members/member1.jpg"
+    }
+  ],
+  "achievements": [
+    {
+      "year": "2024",
+      "achievement": "The Dutch Queen formation and inaugural royal rock performance"
+    }
+  ]
+}

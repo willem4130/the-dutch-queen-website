@@ -1,0 +1,32 @@
+{
+  "id": "the-dutch-queen",
+  "name": "The Dutch Queen",
+  "tagline": "Royal Rock Experience",
+  "genre": "rock",
+  "established": "2024",
+  "theme": {
+    "primaryColor": "amber-900",
+    "secondaryColor": "orange-800",
+    "accentColor": "yellow-600",
+    "animationIntensity": "full",
+    "particleEffects": true,
+    "glowEffects": true
+  },
+  "seo": {
+    "metaTitle": "The Dutch Queen | Official Website",
+    "metaDescription": "Experience the royal rock power of The Dutch Queen - Official band website",
+    "keywords": ["The Dutch Queen", "rock", "live music", "concerts", "dutch", "band"],
+    "ogImage": "/content/bands/the-dutch-queen/assets/logos/og-image.jpg"
+  },
+  "branding": {
+    "logoMain": "/content/bands/the-dutch-queen/assets/logos/main-logo.png",
+    "logoIcon": "/content/bands/the-dutch-queen/assets/logos/icon.png",
+    "favicon": "/content/bands/the-dutch-queen/assets/logos/favicon.ico"
+  },
+  "backgrounds": {
+    "hero": "/content/bands/the-dutch-queen/assets/backgrounds/hero/2b.jpg",
+    "about": "/content/bands/the-dutch-queen/assets/backgrounds/about/1ajpg.jpg",
+    "shows": "/content/bands/the-dutch-queen/assets/backgrounds/shows/1c.jpg",
+    "contact": "/content/bands/the-dutch-queen/assets/backgrounds/contact/1a.jpg"
+  }
+}

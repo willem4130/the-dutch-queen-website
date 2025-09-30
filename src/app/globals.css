@@ -375,63 +375,7 @@ section {
   overflow: hidden;
 }
 
-/* Hero to About transition */
-#home::after {
-  content: '';
-  position: absolute;
-  bottom: -300px;
-  left: 0;
-  right: 0;
-  height: 600px;
-  background: linear-gradient(180deg, 
-    transparent 0%,
-    rgba(44, 62, 58, 0.1) 20%,
-    rgba(44, 62, 58, 0.3) 40%,
-    rgba(44, 62, 58, 0.6) 60%,
-    rgba(44, 62, 58, 0.9) 80%,
-    var(--color-dark-teal) 100%
-  );
-  pointer-events: none;
-  z-index: 2;
-}
-
-/* About to Shows transition */
-#about::after {
-  content: '';
-  position: absolute;
-  bottom: -300px;
-  left: 0;
-  right: 0;
-  height: 600px;
-  background: linear-gradient(180deg,
-    var(--color-dark-teal) 0%,
-    rgba(44, 62, 58, 0.8) 20%,
-    rgba(93, 58, 26, 0.5) 40%,
-    rgba(93, 58, 26, 0.8) 60%,
-    var(--color-deep-brown) 100%
-  );
-  pointer-events: none;
-  z-index: 2;
-}
-
-/* Shows to Gallery transition */
-#shows::after {
-  content: '';
-  position: absolute;
-  bottom: -300px;
-  left: 0;
-  right: 0;
-  height: 600px;
-  background: linear-gradient(180deg,
-    var(--color-deep-brown) 0%,
-    rgba(93, 58, 26, 0.8) 20%,
-    rgba(184, 92, 44, 0.5) 40%,
-    rgba(184, 92, 44, 0.8) 60%,
-    var(--color-burnt-orange) 100%
-  );
-  pointer-events: none;
-  z-index: 2;
-}
+/* Transition gradients removed for clean section breaks */
 
 /* Gallery to Video transition - DISABLED to prevent visual artifacts */
 /* #gallery::after {
@@ -452,24 +396,6 @@ section {
   z-index: 2;
 } */
 
-/* Video to Contact transition */
-#video::after {
-  content: '';
-  position: absolute;
-  bottom: -300px;
-  left: 0;
-  right: 0;
-  height: 600px;
-  background: linear-gradient(180deg,
-    var(--color-warm-orange) 0%,
-    rgba(217, 121, 52, 0.8) 20%,
-    rgba(197, 145, 109, 0.5) 40%,
-    rgba(197, 145, 109, 0.8) 60%,
-    var(--color-light-tan) 100%
-  );
-  pointer-events: none;
-  z-index: 2;
-}
 
 /* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {

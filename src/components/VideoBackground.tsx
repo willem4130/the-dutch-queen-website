@@ -119,9 +119,8 @@ export default function VideoBackground({
         style={{ opacity: overlayOpacity }}
       />
 
-      {/* Gradient overlays for depth */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/40" />
-      <div className="absolute inset-0 bg-gradient-to-br from-[#2C3E3A]/0 via-[#5D3A1A]/30 to-transparent" />
+      {/* Simple overlay for depth */}
+      <div className="absolute inset-0 bg-black/20" />
       
       {/* Vignette effect */}
       <div className="absolute inset-0 bg-gradient-radial from-transparent via-transparent to-black/40" />

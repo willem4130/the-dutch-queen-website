@@ -209,24 +209,24 @@ export const defaultConfig: BandWebsiteConfig = {
 
   // Band Content
   content: {
-    bandName: '[BAND_NAME]',
-    tagline: '[BAND_TAGLINE]',
+    bandName: 'The Dutch Queen',
+    tagline: 'Royal Rock Experience',
     description: {
-      short: '[SHORT_DESCRIPTION]',
-      medium: '[MEDIUM_DESCRIPTION]',
-      long: '[LONG_DESCRIPTION]'
+      short: 'The Dutch Queen delivers royal rock performances with passion and power',
+      medium: 'The Dutch Queen is a dynamic rock band that combines classic rock influences with modern energy, creating an unforgettable live experience.',
+      long: 'Born from a shared love of rock music and live performance, The Dutch Queen brings together talented musicians dedicated to delivering royal rock experiences. We believe in the power of rock music to connect people, evoke emotions, and create lasting memories. Our repertoire spans from classic rock anthems to contemporary hits, all delivered with the regal energy and passion that defines The Dutch Queen.'
     },
     contact: {
-      email: 'contact@[BAND_DOMAIN].com'
+      email: 'contact@thedutchqueen.com'
     },
     social: {
-      facebook: 'https://facebook.com/[BAND_HANDLE]',
-      instagram: 'https://instagram.com/[BAND_HANDLE]'
+      facebook: 'https://facebook.com/thedutchqueen',
+      instagram: 'https://instagram.com/thedutchqueen'
     },
     seo: {
-      metaTitle: '[BAND_NAME] | Official Website',
-      metaDescription: '[SHORT_DESCRIPTION]',
-      keywords: ['band', 'music', 'live', 'shows']
+      metaTitle: 'The Dutch Queen | Official Website',
+      metaDescription: 'Experience the royal rock power of The Dutch Queen - Official band website',
+      keywords: ['The Dutch Queen', 'rock', 'live music', 'concerts', 'dutch', 'band']
     }
   },
 
@@ -234,13 +234,13 @@ export const defaultConfig: BandWebsiteConfig = {
   media: {
     hero: {
       background: '/hero-bg.jpg',
-      fallbackImage: '/hero-fallback.jpg'
+      fallbackImage: '/hero-bg.jpg'
     },
     sections: {
-      about: ['/videos/about-bg-1.mp4'],
-      shows: ['/videos/shows-bg-1.mp4'],
+      about: ['/backgrounds/about-bg.jpg'],
+      shows: ['/backgrounds/shows-bg.jpg'],
       gallery: [],
-      contact: []
+      contact: ['/backgrounds/contact-bg.jpg']
     },
     gallery: {
       images: [

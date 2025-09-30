@@ -1,0 +1,39 @@
+{
+  "upcoming": [
+    {
+      "id": "show-001",
+      "date": "2025-02-15",
+      "time": "20:00",
+      "venue": {
+        "name": "Paradiso",
+        "city": "Amsterdam",
+        "state": "North Holland",
+        "country": "Netherlands"
+      },
+      "ticketUrl": "https://tickets.paradiso.nl/thedutchqueen",
+      "soldOut": false,
+      "featured": true
+    },
+    {
+      "id": "show-002",
+      "date": "2025-03-20",
+      "time": "21:00",
+      "venue": {
+        "name": "013",
+        "city": "Tilburg",
+        "state": "North Brabant",
+        "country": "Netherlands"
+      },
+      "ticketUrl": "https://tickets.013.nl/thedutchqueen",
+      "soldOut": false,
+      "featured": false
+    }
+  ],
+  "past": [],
+  "settings": {
+    "showPastShows": true,
+    "maxUpcomingDisplay": 10,
+    "maxPastDisplay": 5,
+    "autoArchiveAfterDays": 7
+  }
+}
