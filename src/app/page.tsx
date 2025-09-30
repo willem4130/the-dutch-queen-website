@@ -65,16 +65,12 @@ function HomeContent() {
             style={{ animationDelay: '30s', animationDuration: '120s' }}
           />
           
-          {/* Subtle dark teal glow from bottom */}
-          <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-[150%] h-[70%]">
-            <div className="absolute inset-0 bg-gradient-to-t from-[#2C3E3A]/30 via-transparent to-transparent" />
-          </div>
           
           {/* Enhanced mystical fog layers - larger, smoother waves */}
           <motion.div
             className="absolute inset-0"
             style={{
-              background: `radial-gradient(ellipse 800px 400px at 50% 50%, rgba(51, 65, 85, 0.4) 0%, transparent 70%)`,
+              background: `radial-gradient(ellipse 800px 400px at 50% 50%, rgba(100, 100, 100, 0.3) 0%, transparent 70%)`,
               filter: 'blur(40px)',
             }}
             initial={{ x: "-50%", scale: 1 }}
@@ -228,7 +224,7 @@ function HomeContent() {
           />
           
           {/* Atmospheric depth layers */}
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-900/20 via-transparent to-slate-800/30" />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/30" />
           <motion.div
             className="absolute inset-0 bg-gradient-to-r from-indigo-950/10 via-transparent to-purple-950/10"
             animate={{ opacity: [0.1, 0.3, 0.1] }}
@@ -312,24 +308,9 @@ function HomeContent() {
         {/* Overlay for text readability */}
         <div className="absolute inset-0 bg-black/50" />
 
-        {/* Gradient overlays for depth */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/40" />
-        <div className="absolute inset-0 bg-gradient-to-br from-[#2C3E3A]/0 via-[#5D3A1A]/30 to-transparent" />
+        {/* Simple overlay for depth */}
+        <div className="absolute inset-0 bg-black/20" />
         
-        {/* Animated color shift overlay */}
-        <motion.div 
-          className="absolute inset-0 opacity-30"
-          animate={{
-            background: [
-              'radial-gradient(circle at 20% 50%, #2C3E3A 0%, transparent 50%)',
-              'radial-gradient(circle at 80% 50%, #5D3A1A 0%, transparent 50%)',
-              'radial-gradient(circle at 50% 20%, #2C3E3A 0%, transparent 50%)',
-              'radial-gradient(circle at 50% 80%, #5D3A1A 0%, transparent 50%)',
-              'radial-gradient(circle at 20% 50%, #2C3E3A 0%, transparent 50%)'
-            ]
-          }}
-          transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-        />
         
         <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
           <motion.div
@@ -429,13 +410,13 @@ function HomeContent() {
       {/* Gallery Section - Restored Atmospheric Framework */}
       <section id="gallery" className="relative overflow-hidden pt-8 h-screen max-h-screen">
         {/* Much darker, more atmospheric background */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#1A1A1A] via-[#2D1810] to-[#0F0F0F]"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-black via-black to-black"></div>
 
         {/* Enhanced dark fog layers */}
         <motion.div
           className="absolute inset-0 opacity-40"
           style={{
-            background: `radial-gradient(ellipse 1400px 700px at 50% 50%, rgba(45, 24, 16, 0.6) 0%, transparent 70%)`,
+            background: `radial-gradient(ellipse 1400px 700px at 50% 50%, rgba(50, 50, 50, 0.4) 0%, transparent 70%)`,
             filter: 'blur(100px)',
           }}
           animate={{
