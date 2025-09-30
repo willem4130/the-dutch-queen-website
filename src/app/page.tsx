@@ -301,17 +301,20 @@ function HomeContent() {
 
       {/* About Section */}
       <section id="about" className="min-h-screen flex items-center justify-center py-20 relative overflow-hidden">
-        {/* Video Background */}
-        <VideoBackground 
-          videos={[
-            '/videos/about-bg-1.mp4',
-            // Add more video paths here as you add them
-            // '/videos/about-bg-2.mp4',
-            // '/videos/about-bg-3.mp4',
-          ]}
-          fallbackColor="#2C3E3A"
-          overlayOpacity={0.5}
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{
+            backgroundImage: `url(${media.sections.about?.[0] || '/backgrounds/about-bg.jpg'})`,
+          }}
         />
+
+        {/* Overlay for text readability */}
+        <div className="absolute inset-0 bg-black/50" />
+
+        {/* Gradient overlays for depth */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/40" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#2C3E3A]/0 via-[#5D3A1A]/30 to-transparent" />
         
         {/* Animated color shift overlay */}
         <motion.div 
@@ -354,17 +357,16 @@ function HomeContent() {
 
       {/* Shows Section - Misty Morning */}
       <section id="shows" className="min-h-screen flex items-center justify-center py-20 relative overflow-hidden">
-        {/* Video Background */}
-        <VideoBackground 
-          videos={[
-            '/videos/shows-bg-1.mp4',
-            // Add more video paths here as you add them
-            // '/videos/shows-bg-2.mp4',
-            // '/videos/shows-bg-3.mp4',
-          ]}
-          fallbackColor="#5D3A1A"
-          overlayOpacity={0.6}
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{
+            backgroundImage: `url(${media.sections.shows?.[0] || '/backgrounds/shows-bg.jpg'})`,
+          }}
         />
+
+        {/* Overlay for text readability */}
+        <div className="absolute inset-0 bg-black/60" />
         
         {/* Theatrical spotlight effect overlay */}
         <div className="absolute inset-0 pointer-events-none">

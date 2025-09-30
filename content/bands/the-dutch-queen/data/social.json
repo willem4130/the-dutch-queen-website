@@ -1,0 +1,44 @@
+{
+  "platforms": {
+    "facebook": {
+      "url": "https://facebook.com/thedutchqueen",
+      "handle": "@thedutchqueen",
+      "active": true
+    },
+    "instagram": {
+      "url": "https://instagram.com/thedutchqueen",
+      "handle": "@thedutchqueen",
+      "active": true
+    },
+    "twitter": {
+      "url": "https://twitter.com/thedutchqueen",
+      "handle": "@thedutchqueen",
+      "active": true
+    },
+    "youtube": {
+      "url": "https://youtube.com/@thedutchqueen",
+      "channelId": "thedutchqueen-channel-id",
+      "active": true
+    },
+    "spotify": {
+      "url": "https://open.spotify.com/artist/thedutchqueen-artist-id",
+      "artistId": "thedutchqueen-artist-id",
+      "active": false
+    },
+    "bandcamp": {
+      "url": "https://thedutchqueen.bandcamp.com",
+      "active": false
+    },
+    "tiktok": {
+      "url": "https://tiktok.com/@thedutchqueen",
+      "handle": "@thedutchqueen",
+      "active": false
+    }
+  },
+  "preferredOrder": ["youtube", "instagram", "facebook", "twitter"],
+  "displaySettings": {
+    "showInHeader": true,
+    "showInFooter": true,
+    "showInContact": true
+  }
+}

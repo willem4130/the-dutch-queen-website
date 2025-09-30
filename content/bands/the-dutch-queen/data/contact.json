@@ -1,0 +1,37 @@
+{
+  "primary": {
+    "email": "contact@thedutchqueen.com",
+    "phone": "+31 (0) 20 123-4567",
+    "phoneDisplay": "+31 20 123 4567"
+  },
+  "booking": {
+    "email": "booking@thedutchqueen.com",
+    "phone": "+31 (0) 20 123-4568",
+    "contactPerson": "Booking Manager"
+  },
+  "press": {
+    "email": "press@thedutchqueen.com",
+    "contactPerson": "Press Contact"
+  },
+  "management": {
+    "company": "Dutch Queen Management",
+    "email": "management@thedutchqueen.com",
+    "phone": "+31 (0) 20 123-4569"
+  },
+  "location": {
+    "city": "Amsterdam",
+    "state": "North Holland",
+    "country": "Netherlands",
+    "timezone": "Europe/Amsterdam"
+  },
+  "office": {
+    "address": "123 Rock Street",
+    "city": "Amsterdam",
+    "state": "North Holland",
+    "zip": "1012 AB",
+    "country": "Netherlands",
+    "showOnWebsite": false
+  },
+  "responseTime": "24-48 hours",
+  "preferredContact": "email"
+}
